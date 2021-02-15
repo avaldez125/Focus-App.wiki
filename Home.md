@@ -5,6 +5,8 @@ This is an app that features a handful of tools to help people with ADHD or othe
 Users are able to input text into Folkus and read the text either using text-to-speech tools or advance through text manually one sentence at a time. Text would be the responsibility of the user, and after verification of these terms, the user could access, edit, and delete the text stored at any time. As this is a note-taking app, users could also copy and paste images, create and use tags, and search for those tags. 
 
 
+***
+
 For a list of functional requirements, see the following page:
 
 > [Functional Requirements](https://github.com/avaldez125/Focus-App/wiki/Functional-requirements)
