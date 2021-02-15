@@ -11,4 +11,6 @@ For a list of functional requirements, see the following page:
 
 For a list of non-functional requirements, see the following page:
 
+> [Non-Functional Requirements](https://github.com/avaldez125/Focus-App/wiki/Non-functional-requirements)
+
 For a simple use-case diagram based on the above requirements, see the following page: 
