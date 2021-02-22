@@ -7,14 +7,15 @@ Users are able to input text into Folkus and read the text either using text-to-
 
 ***
 
-For a list of functional requirements, see the following page:
 
-> [Functional Requirements](https://github.com/avaldez125/Focus-App/wiki/Functional-requirements)
 
-For a list of non-functional requirements, see the following page:
+[Functional Requirements](https://github.com/avaldez125/Focus-App/wiki/Functional-requirements)
 
-> [Non-Functional Requirements](https://github.com/avaldez125/Focus-App/wiki/Non-functional-requirements)
 
-For a simple use-case diagram based on the above requirements, see the following page: 
+[Non-Functional Requirements](https://github.com/avaldez125/Focus-App/wiki/Non-functional-requirements)
 
-> [Use-Case Diagram](https://github.com/avaldez125/Focus-App/wiki/Use-Case-Diagram)
+
+[Use-Case Diagram](https://github.com/avaldez125/Focus-App/wiki/Use-Case-Diagram)
+
+[Improved Use-Case Diagram](https://github.com/avaldez125/Focus-App/wiki/Improved-Use-Case-Diagram)
+
