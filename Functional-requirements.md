@@ -1,5 +1,13 @@
-1. Users are able to input text and images
-2. Users are able to edit and delete any content they input into the app
-3. Users are able to view input text and images from any device
-4. Users are able to review input text via text-to-speech
-5. Users are able to review input text in single-sentence format that advances with a click or a tap
+# Functional Requirements
+
+|  ID  | Requirement | Priority | Comment |
+|  --- | ---         | ---      | ---     |
+|  1 | Input Text | High | None |
+|  2 | Input Images | High | None |
+|  3 | Edit/Delete Previously Input Information | High | None |
+|  4 | View Input Content from any Device | Low | None |
+|  5 | Review Input Content via Text-to-Speech | High | None |
+|  6 | Review Input Content in Single-Sentence Format | Low | None |
+
+
+
