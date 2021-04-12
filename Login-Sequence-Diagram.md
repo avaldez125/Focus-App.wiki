@@ -1,1 +1,1 @@
-Sample
+![](https://github.com/avaldez125/Focus-App/blob/master/images/loginSequenceDiagram.png)
