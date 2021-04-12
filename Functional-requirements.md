@@ -8,6 +8,7 @@
 |  4 | View Input Content from any Device | Low | None |
 |  5 | Review Input Content via Text-to-Speech | High | None |
 |  6 | Review Input Content in Single-Sentence Format | Low | None |
-
+|  7 | Register for New Account | High| None |
+|  8 | Login to Existing Account | High| None |
 
 
