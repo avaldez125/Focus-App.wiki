@@ -24,10 +24,14 @@ Users are able to input text into Focus and read the text either using text-to-s
 
 [Login](https://github.com/avaldez125/Focus-App/wiki/Login-Object-Interaction-Diagram)
 
-['New Note'](https://github.com/avaldez125/Focus-App/wiki/New-Note-Object-Interaction-Diagram)
+[Create New Note](https://github.com/avaldez125/Focus-App/wiki/New-Note-Object-Interaction-Diagram)
 
 [Edit-Delete](https://github.com/avaldez125/Focus-App/wiki/Edit-Delete-Object-Interaction-Diagram)
 
 [Logout](https://github.com/avaldez125/Focus-App/wiki/Logout-Object-Interaction-Diagram)
 
-['My Account'](https://github.com/avaldez125/Focus-App/wiki/My-Account-Object-Interaction-Diagram)
+[My Account/Account Settings](https://github.com/avaldez125/Focus-App/wiki/My-Account-Object-Interaction-Diagram)
+
+[Reset Password](https://github.com/avaldez125/Focus-App/wiki/Reset-Password-Object-Interaction-Diagram)
+
+[Sentence-by-Sentence Note Review](https://github.com/avaldez125/Focus-App/wiki/Sentence-by-Sentence-Note-Review-Object-Interaction-Diagram)
