@@ -27,3 +27,7 @@ Users are able to input text into Focus and read the text either using text-to-s
 ['New Note'](https://github.com/avaldez125/Focus-App/wiki/New-Note-Object-Interaction-Diagram)
 
 [Edit-Delete](https://github.com/avaldez125/Focus-App/wiki/Edit-Delete-Object-Interaction-Diagram)
+
+[Logout](https://github.com/avaldez125/Focus-App/wiki/Logout-Object-Interaction-Diagram)
+
+['My Account'](https://github.com/avaldez125/Focus-App/wiki/My-Account-Object-Interaction-Diagram)
