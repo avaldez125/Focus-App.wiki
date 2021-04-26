@@ -1,0 +1,1 @@
+![](https://github.com/avaldez125/Focus-App/blob/master/images/MyAccount.png)
