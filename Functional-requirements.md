@@ -10,5 +10,5 @@
 |  6 | Review Input Content in Single-Sentence Format | Low | None |
 |  7 | Register for New Account | High| None |
 |  8 | Login to Existing Account | High| None |
-
+|  8 | Logout of session | High| None |
 
