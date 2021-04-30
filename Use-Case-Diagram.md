@@ -1,1 +1,0 @@
-![Use-Case.png](https://github.com/avaldez125/Focus-App/blob/master/images/Use-case.png)
