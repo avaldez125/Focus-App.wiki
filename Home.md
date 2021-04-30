@@ -15,9 +15,7 @@ Users are able to input text into Focus and read the text either using text-to-s
 
 # Use-Case Diagram
 
-[Use-Case Diagram](https://github.com/avaldez125/Focus-App/wiki/Use-Case-Diagram)
-
-[Improved Use-Case Diagram](https://github.com/avaldez125/Focus-App/wiki/Improved-Use-Case-Diagram)
+[Use-Case Diagram](https://github.com/avaldez125/Focus-App/wiki/Improved-Use-Case-Diagram)
 
 # Functional Requirement Object Interaction Diagrams
 [Registration](https://github.com/avaldez125/Focus-App/wiki/Registration-Object-Interaction-Diagram)
